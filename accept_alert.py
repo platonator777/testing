@@ -44,7 +44,7 @@ send_button = browser.find_element_by_class_name("btn-primary")
 send_button.click()
 
 # все еще не "умеем" пользоваться нормальными ожиданиями
-time.sleep(1)
+time.sleep(10)
 
 # ждём алерта, достаем из него текст
 alert = browser.switch_to.alert
